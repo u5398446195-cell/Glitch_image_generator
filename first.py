@@ -720,7 +720,7 @@ for i in range(number_images):
 
     safe_mode = mode_name.replace(" ", "_").replace("!", "")
 
-    output = f"Your_glitched_images/glitch_{safe_mode}_{seed}.png"
+    output = f"/glitch_{safe_mode}_{seed}.png"
 
     result.save(output)
 
