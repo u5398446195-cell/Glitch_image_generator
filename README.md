@@ -1,7 +1,4 @@
-<!-- BANNER: put a wide glitched image in assets/banner.png (about 1200 x 400) -->
-<p align="center">
-  <img src="assets/banner.png" alt="Glitch Image Generator banner" width="100%">
-</p>
+
 
 <h1 align="center">Glitch Image Generator</h1>
 
@@ -19,20 +16,27 @@
 
 ---
 
-## Before / After
+## Before / After with soft mode
 
 <!-- Put one source image and its glitched version in assets/ -->
 | Before | After |
 | :---: | :---: |
-| <img src="assets/before.png" alt="Source image" width="400"> | <img src="assets/after.png" alt="Glitched image" width="400"> |
+| <img width="600" height="452" alt="b1622d27dae209b62a8dd84fc6e01721" src="https://github.com/user-attachments/assets/80a21f6c-dd43-4aa2-b7d3-2de242bdbe29" /> |<img width="600" height="452" alt="glitched_image_git" src="https://github.com/user-attachments/assets/53181837-6f1c-4de4-8248-b94c238fead3" />
 
-## Gallery
+
+
+
+## Gallery (i used two images to have a better result ) 
 
 <!-- Put 6 glitched images in assets/ (example_1.png ... example_6.png) -->
 | | | |
-| :---: | :---: | :---: |
-| <img src="assets/example_1.png" alt="Example 1" width="260"> | <img src="assets/example_2.png" alt="Example 2" width="260"> | <img src="assets/example_3.png" alt="Example 3" width="260"> |
-| <img src="assets/example_4.png" alt="Example 4" width="260"> | <img src="assets/example_5.png" alt="Example 5" width="260"> | <img src="assets/example_6.png" alt="Example 6" width="260"> |
+| :---: |
+| <img width="1199" height="799" alt="Image_glitched_4" src="https://github.com/user-attachments/assets/fa964b52-e0ad-4e60-8a07-cec249a672fd" />
+ | <img width="500" height="281" alt="Image_glitched_5" src="https://github.com/user-attachments/assets/278d7749-7399-4fb6-8885-bbcfc3c8db99" />
+ | <img width="735" height="414" alt="Image_glitched_6" src="https://github.com/user-attachments/assets/09c0fe14-636b-4bd0-8d76-815e882c5f0e" />
+ |
+| <img width="882" height="576" alt="Image_glitched_2" src="https://github.com/user-attachments/assets/9d33e811-13e9-4986-b03a-76b0201ba197" />
+ | <img width="736" height="414" alt="Image_glitched_3" src="https://github.com/user-attachments/assets/994ab5bd-3598-4d1b-92bf-857912ce09f3" />|
 
 ---
 
@@ -159,7 +163,7 @@ Glitch_image_generator/
 
 ## Expo
 
-See the results in the online exhibition: **[Glitch Expo](https://your-expo-link.vercel.app)** <!-- replace with your link -->
+See the results in the online exhibition: **[Glitch Expo](https://gallery-glitch.vercel.app)**
 
 ## Image credits
 
