@@ -29,14 +29,11 @@
 ## Gallery (i used two images) 
 
 <!-- Put 6 glitched images in assets/ (example_1.png ... example_6.png) -->
-| | | |
-| :---: |
-| <img width="1199" height="799" alt="Image_glitched_4" src="https://github.com/user-attachments/assets/fa964b52-e0ad-4e60-8a07-cec249a672fd" />
- | <img width="500" height="281" alt="Image_glitched_5" src="https://github.com/user-attachments/assets/278d7749-7399-4fb6-8885-bbcfc3c8db99" />
- | <img width="735" height="414" alt="Image_glitched_6" src="https://github.com/user-attachments/assets/09c0fe14-636b-4bd0-8d76-815e882c5f0e" />
- |
-| <img width="882" height="576" alt="Image_glitched_2" src="https://github.com/user-attachments/assets/9d33e811-13e9-4986-b03a-76b0201ba197" />
- | <img width="736" height="414" alt="Image_glitched_3" src="https://github.com/user-attachments/assets/994ab5bd-3598-4d1b-92bf-857912ce09f3" />|
+<img width="1199" height="799" alt="Image_glitched_4" src="https://github.com/user-attachments/assets/fa964b52-e0ad-4e60-8a07-cec249a672fd" />
+  <img width="500" height="281" alt="Image_glitched_5" src="https://github.com/user-attachments/assets/278d7749-7399-4fb6-8885-bbcfc3c8db99" />
+  <img width="735" height="414" alt="Image_glitched_6" src="https://github.com/user-attachments/assets/09c0fe14-636b-4bd0-8d76-815e882c5f0e" />
+ <img width="882" height="576" alt="Image_glitched_2" src="https://github.com/user-attachments/assets/9d33e811-13e9-4986-b03a-76b0201ba197" />
+ <img width="736" height="414" alt="Image_glitched_3" src="https://github.com/user-attachments/assets/994ab5bd-3598-4d1b-92bf-857912ce09f3" />
 
 ---
 
