@@ -26,7 +26,7 @@
 
 
 
-## Gallery (i used two images to have a better result ) 
+## Gallery (i used two images) 
 
 <!-- Put 6 glitched images in assets/ (example_1.png ... example_6.png) -->
 | | | |
